@@ -1,12 +1,12 @@
 # Calculator
-Ex.No:06 JavaScript Calculator
-Date:4/12/2026
-26009583
-Kamalesh SR
-AIM
+##Ex.No:06 JavaScript Calculator
+##Date:4/12/2026
+##Reg no:26009583
+##Name:Kamalesh SR
+##AIM
 To design and develop a simple calculator using HTML, CSS, and JavaScript to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
 
-ALGORITHM
+##ALGORITHM
 Create an HTML page to design the calculator interface.
 Create a display field to show the numbers and calculation results.
 Create buttons for digits from 0 to 9 and arithmetic operators.
